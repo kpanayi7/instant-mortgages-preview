@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Income Protection — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Income protection advice — a regular monthly income if accident or illness stops you working, for employed and self-employed people. We compare plans across the market. Woodford Green, London &amp; Essex.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,23 +64,28 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="protection.html">Protection</a> <span>/</span> Income protection</p>
-    <h1>Income protection</h1>
-    <p class="lede">A regular monthly income if accident or illness stops you working — paid for as long as you can't return, so the mortgage and the bills carry on being met.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> <a href="protection.html">Protection</a> <span>/</span> Income protection</p>
+    <h1 data-motion="lines">Income protection</h1>
+    <p class="lede" data-motion="rise">A regular monthly income if accident or illness stops you working — paid for as long as you can't return, so the mortgage and the bills carry on being met.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><path d="M16 42h80a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H16z"/><path d="M16 42 78 24l6 18"/><path d="M104 60H84a10 10 0 0 0 0 20h20"/><circle cx="86" cy="70" r="3"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap cols">
     <div>
+      <div class="chapter" data-motion="rise">
       <p class="eyebrow">What it is</p>
       <h2>Your salary's understudy</h2>
       <p>An income protection plan pays you a regular income if you're unable to work because of an accident or illness. It keeps paying for as long as you can't return to work, right up to the end date of the policy — typically your normal retirement age. Not a one-off payment: a monthly income, month after month, for as long as you need it.</p>
       <p>Advisers often call this the foundation of any financial plan, and for a simple reason: everything else you pay for — the mortgage, other insurance, savings — depends on income coming into the household. Protect that, and the rest stands.</p>
-
-      <p class="eyebrow" style="margin-top:36px;">Who it's for</p>
+      </div>
+      <div class="chapter" data-motion="rise">
+      <p class="eyebrow">Who it's for</p>
       <h2>Anyone who works — employed or self-employed</h2>
       <p>If you work for a living, this cover is designed for you. Even if your employer provides sick pay, it's unlikely to last longer than twelve months — and if you're self-employed, there may be nothing behind you at all. Income protection picks up where sick pay stops, for as long as you're unable to work.</p>
       <p>Plans can be adapted to fit around any protection you already have, so you're not paying twice for the same thing. As whole-of-market advisers, we'll compare plans across providers and recommend the one that best meets your requirements.</p>
@@ -90,8 +98,9 @@
         <li>Covers any accident or illness that keeps you off work — not just a set list</li>
         <li>We compare plans from across the market and set the cover at the right level</li>
       </ul>
-
-      <p class="eyebrow" style="margin-top:36px;">Common questions</p>
+      </div>
+      <div class="chapter chapter-faq" data-motion="rise">
+      <p class="eyebrow">Common questions</p>
       <h2>Income protection, answered</h2>
       <div class="faq">
         <details>
@@ -111,8 +120,10 @@
           <p>Critical illness cover pays a one-off lump sum on diagnosis of a specified illness. Income protection pays a regular income, and it isn't limited to a list of conditions — any accident or illness that keeps you off work can qualify. Many people hold both; your adviser will help you find the right balance.</p>
         </details>
       </div>
+      </div>
+
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -128,9 +139,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Protection sorted in the same conversation</h2>
+    <h2 data-motion="lines">Protection sorted in the same conversation</h2>
     <p class="lede">A free, no-obligation chat with a qualified adviser — plain answers about the cover you need, and none you don't.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -191,6 +202,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

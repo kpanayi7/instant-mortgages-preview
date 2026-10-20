@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact Us — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Request a free callback from a qualified mortgage adviser, or call 0208 498 9222 — Mon–Fri 9am–5:30pm, 374–376 High Road, Woodford Green, Essex IG8 0XQ.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,11 +64,14 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> Contact</p>
-    <h1>Let's talk about your plans</h1>
-    <p class="lede">Request a free callback and a qualified adviser will ring you at a time that suits — or call, WhatsApp, email or drop into our Woodford Green office.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> Contact</p>
+    <h1 data-motion="lines">Let's talk about your plans</h1>
+    <p class="lede" data-motion="rise">Request a free callback and a qualified adviser will ring you at a time that suits — or call, WhatsApp, email or drop into our Woodford Green office.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><path d="M20 26h80a9 9 0 0 1 9 9v40a9 9 0 0 1-9 9H52L30 102V84H20a9 9 0 0 1-9-9V35a9 9 0 0 1 9-9z"/><path d="M40 55h.5M60 55h.5M80 55h.5" stroke-width="8"/></svg>
   </div>
 </section>
 
@@ -123,7 +129,7 @@
       </div>
       <p style="margin-top:18px;"><small>Details submitted through this form are confidential and are protected under the General Data Protection Regulations in accordance with our <a href="https://www.instant-mortgages.com/privacy-policy">privacy policy</a>. The information is used only to contact you about the areas you've expressed an interest in.</small></p>
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -143,9 +149,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Come and experience the instant difference</h2>
+    <h2 data-motion="lines">Come and experience the instant difference</h2>
     <p class="lede">A free, no-obligation chat with a qualified adviser — and honest answers about what you can afford.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="tel:02084989222">Call 0208 498 9222</a>
@@ -206,6 +212,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

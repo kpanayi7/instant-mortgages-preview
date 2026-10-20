@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Purchase Mortgages — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Moving home or buying your next property? Instant Mortgages searches the whole market, compares porting your current deal against a new one, and handles the whole purchase. FCA authorised.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,23 +64,28 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Purchase mortgages</p>
-    <h1>Purchase mortgages</h1>
-    <p class="lede">Moving home, or buying your next property? The deal that suited you last time may not be the right one now. We look at your circumstances today, search the whole market, and recommend the mortgage that genuinely fits — including whether to take your current deal with you.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Purchase mortgages</p>
+    <h1 data-motion="lines">Purchase mortgages</h1>
+    <p class="lede" data-motion="rise">Moving home, or buying your next property? The deal that suited you last time may not be the right one now. We look at your circumstances today, search the whole market, and recommend the mortgage that genuinely fits — including whether to take your current deal with you.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><path d="M16 58 60 22l44 36"/><path d="M28 49v47h64V49"/><path d="M51 96V72h18v24"/><path d="M82 39V26h9v20"/><path d="M8 104h104"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap cols">
     <div>
+      <div class="chapter" data-motion="rise">
       <p class="eyebrow">Your next move</p>
       <h2>The right mortgage for where you are now</h2>
       <p>Whether you've bought before or this is your second or third move, choosing the right mortgage isn't always straightforward. What looks right today may not suit you in 18 months as your circumstances change — a fixed rate that's too short, a term that's too long, or a lender whose criteria don't fit your income.</p>
       <p>As a whole-of-market broker, we examine your circumstances and search every major lender — schemes updated daily — for the most suitable products to fund your purchase. For each option we'll explain the pros and cons plainly: rate, fees, flexibility and how the lender treats people like you.</p>
-
-      <p class="eyebrow" style="margin-top:24px;">Port or switch?</p>
+      </div>
+      <div class="chapter" data-motion="rise">
+      <p class="eyebrow">Port or switch?</p>
       <h2>Keep your current deal, or start fresh?</h2>
       <p>If you already have a mortgage, one of the first questions is whether to <strong>port</strong> it — take your existing deal to the new property — or pay it off and take a new one. Porting can avoid early repayment charges and keep a good rate; a new deal can mean a better rate or more borrowing. The right answer depends on your current rate, any charges, and how much more you need to borrow. We'll run both numbers for you before you commit to anything.</p>
       <p>Want a head start? Use our calculator for a rough idea of what you could borrow and what the repayments might look like — then one of our advisers will start searching the market for you straight away. All figures shown are illustrative until your adviser confirms them.</p>
@@ -93,8 +101,9 @@
         <a class="btn btn-solid" href="contact.html">Book a free callback</a>
         <a class="btn btn-ink" href="mortgage-calculators.html">Try the calculators</a>
       </div>
-
-      <p class="eyebrow" style="margin-top:24px;">Common questions</p>
+      </div>
+      <div class="chapter chapter-faq" data-motion="rise">
+      <p class="eyebrow">Common questions</p>
       <h2>Purchase mortgage FAQs</h2>
       <div class="faq">
         <details>
@@ -114,8 +123,10 @@
           <p>Straight away. Once you've had your free initial chat, your adviser begins searching the market for you the same day, and our administration team handles the chasing with your lender, solicitor and estate agent — you only ever need to make one call.</p>
         </details>
       </div>
+      </div>
+
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -131,9 +142,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Found your next home?</h2>
+    <h2 data-motion="lines">Found your next home?</h2>
     <p class="lede">A free, no-obligation chat with a qualified adviser — and the right mortgage for your move.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -194,6 +205,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

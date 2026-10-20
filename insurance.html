@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Insurance — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Buildings, contents and landlords insurance from an extensive panel of insurers. One call could find the best cover and price for you — 0208 498 9222.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,34 +64,37 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> Insurance</p>
-    <h1>Insurance for your home and belongings</h1>
-    <p class="lede">Things happen when you least expect them. We search an extensive panel of insurers to find the cover that suits you best — so leave the shopping around to us. One phone call could find the right cover at the right price.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> Insurance</p>
+    <h1 data-motion="lines">Insurance for your home and belongings</h1>
+    <p class="lede" data-motion="rise">Things happen when you least expect them. We search an extensive panel of insurers to find the cover that suits you best — so leave the shopping around to us. One phone call could find the right cover at the right price.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><path d="M12 60C12 34 34 14 60 14s48 20 48 46c-6-7-18-7-24 0-6-7-18-7-24 0-6-7-18-7-24 0-6-7-18-7-24 0z"/><path d="M60 60v34a9 9 0 0 1-18 0"/><path d="M60 14V8"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <div class="center">
+    <div class="center" data-motion="rise">
       <p class="eyebrow">What we cover</p>
       <h2>Three kinds of cover, one phone call</h2>
     </div>
-    <div class="tiles">
-      <a class="tile reveal" href="building-insurance.html">
+    <div class="tiles" data-motion="rise" data-motion-stagger>
+      <a class="tile" href="building-insurance.html">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8M9.5 20v-6h5v6"/></svg></div>
         <h3>Buildings insurance</h3>
         <p>Covers the structure of your home — walls, roof and fittings — and it's a condition of most mortgages.</p>
         <span class="go">Cover your building</span>
       </a>
-      <a class="tile reveal" href="contents-insurance.html">
+      <a class="tile" href="contents-insurance.html">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M3.5 8.5 12 4l8.5 4.5v7L12 20l-8.5-4.5v-7ZM3.5 8.5 12 13m0 0 8.5-4.5M12 13v7"/></svg></div>
         <h3>Contents insurance</h3>
         <p>Protects everything inside your home — furniture, tech and valuables — against theft, fire and damage.</p>
         <span class="go">Cover your contents</span>
       </a>
-      <a class="tile reveal" href="landlords-insurance.html">
+      <a class="tile" href="landlords-insurance.html">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20h16M6.5 20V6.5h7V20M13.5 10.5h4V20M9.2 9.5h.6M9.2 12.5h.6M9.2 15.5h.6"/></svg></div>
         <h3>Landlords insurance</h3>
         <p>Specialist cover for rental property — the building, loss of rent and landlord liability in one policy.</p>
@@ -116,7 +122,7 @@
         <a class="btn btn-ink" href="contact.html">Get a quote</a>
       </div>
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -132,9 +138,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Come and experience the instant difference</h2>
+    <h2 data-motion="lines">Come and experience the instant difference</h2>
     <p class="lede">One free phone call — and we'll do the shopping around to find the cover that suits you best.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -195,6 +201,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

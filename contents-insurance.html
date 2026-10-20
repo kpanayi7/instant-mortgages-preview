@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contents Insurance — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Contents insurance advice from Instant Mortgages Ltd, Woodford Green. Protect your furniture, electricals, jewellery and valuables against theft, fire and accidental damage.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,24 +64,29 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="insurance.html">Insurance</a> <span>/</span> Contents insurance</p>
-    <h1>Contents insurance</h1>
-    <p class="lede">Everything you'd take with you if you moved — your furniture, TV, laptop, jewellery — protected against theft, fire and accidents. We'll find you a policy that covers what you actually own.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> <a href="insurance.html">Insurance</a> <span>/</span> Contents insurance</p>
+    <h1 data-motion="lines">Contents insurance</h1>
+    <p class="lede" data-motion="rise">Everything you'd take with you if you moved — your furniture, TV, laptop, jewellery — protected against theft, fire and accidents. We'll find you a policy that covers what you actually own.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><path d="M26 62V46a10 10 0 0 1 10-10h48a10 10 0 0 1 10 10v16"/><path d="M14 66a8 8 0 0 1 16 0v10h60V66a8 8 0 0 1 16 0v22H14z"/><path d="M24 88v10M96 88v10"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap cols">
     <div>
+      <div class="chapter" data-motion="rise">
       <p class="eyebrow">What it covers</p>
       <h2>Cover for the things inside your home</h2>
       <p>Contents insurance covers loss of or damage to your possessions — furniture, electrical goods and everything else inside your home. Most policies protect you against theft and fire as standard, and you can add accidental damage cover for the mishaps you cause yourself. Some policies even cover items you take out of the house, like cameras, jewellery and bags.</p>
       <p>Levels of cover vary a lot between policies, which is exactly why we compare them for you. It's vital to understand the full terms before you buy — and we'll walk you through the key policy information in plain English so there are no surprises when you claim.</p>
       <p>Worth knowing: some policies offer "new for old" cover, replacing an old damaged appliance with a brand-new one when you claim. And if your policy doesn't cover belongings while you travel, separate travel insurance can fill the gap.</p>
-
-      <p class="eyebrow" style="margin-top:32px;">The small print that matters</p>
+      </div>
+      <div class="chapter" data-motion="rise">
+      <p class="eyebrow">The small print that matters</p>
       <h2>What isn't covered</h2>
       <p>Every insurer sets a maximum payout, and many cap what they'll pay for any single item. If you own something valuable — expensive jewellery or camera equipment, say — it usually needs to be listed individually on the policy, so it pays to add up what your contents are really worth.</p>
       <p>Your cover can also be affected or cancelled if you leave your home empty for a long period, or if you let it out. And damage to the building itself isn't included — that needs separate <a href="building-insurance.html">buildings insurance</a>, though buying the two together often earns a discount.</p>
@@ -91,8 +99,9 @@
         <li>No claims discount, plus savings for alarms, window locks and Neighbourhood Watch</li>
         <li>We compare the cover, not just the price — cheap isn't always protected</li>
       </ul>
-
-      <p class="eyebrow" style="margin-top:32px;">Common questions</p>
+      </div>
+      <div class="chapter chapter-faq" data-motion="rise">
+      <p class="eyebrow">Common questions</p>
       <h2>Contents insurance FAQs</h2>
       <div class="faq">
         <details>
@@ -112,8 +121,10 @@
           <p>It can — premiums may rise the following year, and an insurer may decline to cover the same risk again if it happens repeatedly. Your adviser can talk through whether a small claim is worth making.</p>
         </details>
       </div>
+      </div>
+
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -129,9 +140,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Protect what's inside your home</h2>
+    <h2 data-motion="lines">Protect what's inside your home</h2>
     <p class="lede">A quick chat is all it takes — we'll find contents cover that fits what you own, often alongside your buildings policy for a better price.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -192,6 +203,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

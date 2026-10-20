@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Remortgaging — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Fixed rate ending? Instant Mortgages compares remortgage deals from the whole market — and a switch with your current lender — so you never drift onto the standard variable rate. Lock a new rate up to 6 months early.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,23 +64,28 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Remortgaging</p>
-    <h1>Remortgaging</h1>
-    <p class="lede">Fixed rate coming to an end? Don't drift onto your lender's standard variable rate. We compare a new deal from the whole market against simply switching with your current lender — and tell you honestly which saves you more.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Remortgaging</p>
+    <h1 data-motion="lines">Remortgaging</h1>
+    <p class="lede" data-motion="rise">Fixed rate coming to an end? Don't drift onto your lender's standard variable rate. We compare a new deal from the whole market against simply switching with your current lender — and tell you honestly which saves you more.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><path d="M98 60a38 38 0 1 1-11-27"/><path d="M98 18v20H78"/><path d="M47 73 73 47"/><circle cx="49" cy="49" r="5"/><circle cx="71" cy="71" r="5"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap cols">
     <div>
+      <div class="chapter" data-motion="rise">
       <p class="eyebrow">Why remortgage</p>
       <h2>Most people switch for one simple reason: it's cheaper</h2>
       <p>When you remortgage, you switch your mortgage to a new deal — often with a new lender. Most people do it because their introductory fixed or discounted rate is ending, and staying put means rolling onto a much higher standard variable rate. A new deal can cut your monthly payments straight away.</p>
       <p>Remortgaging can also let you <strong>release equity</strong> from your home — for improvements, for example — or restructure your borrowing. If you're thinking of consolidating debts against your home, we'll be straight with you: spreading them over a longer term can increase the total amount you pay back, so it isn't right for everyone, and we'll show you the full cost before you decide.</p>
-
-      <p class="eyebrow" style="margin-top:24px;">The honest check</p>
+      </div>
+      <div class="chapter" data-motion="rise">
+      <p class="eyebrow">The honest check</p>
       <h2>Sometimes the best deal is staying put — we'll tell you</h2>
       <p>A remortgage isn't the best option in every case, and a lower headline rate doesn't always mean a cheaper mortgage. A new lender may charge valuation and solicitor's fees you've already paid once, your existing lender may apply an early repayment charge, and a lower monthly payment can hide a longer overall term. We check all of it.</p>
       <p>Often your current lender will let you switch to one of their new deals — a product transfer — with none of those costs. Because we're whole-of-market, we compare that option against every major lender's deals and recommend whichever genuinely leaves you better off.</p>
@@ -93,8 +101,9 @@
         <a class="btn btn-solid" href="contact.html">Book a free callback</a>
         <a class="btn btn-ink" href="live-mortgage-rates.html">See today's rates</a>
       </div>
-
-      <p class="eyebrow" style="margin-top:24px;">Common questions</p>
+      </div>
+      <div class="chapter chapter-faq" data-motion="rise">
+      <p class="eyebrow">Common questions</p>
       <h2>Remortgage FAQs</h2>
       <div class="faq">
         <details>
@@ -114,8 +123,10 @@
           <p>It can lower your monthly outgoings, but think carefully before securing other debts against your home. Spreading debts over a longer mortgage term usually increases the total amount you repay, and your home may be repossessed if you don't keep up repayments. We'll show you the full lifetime cost before you decide.</p>
         </details>
       </div>
+      </div>
+
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -131,9 +142,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Is your fixed rate ending soon?</h2>
+    <h2 data-motion="lines">Is your fixed rate ending soon?</h2>
     <p class="lede">A free, no-obligation review of your mortgage — and an honest answer on whether switching saves you money.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -194,6 +205,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

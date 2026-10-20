@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mortgage Calculators — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Work out roughly how much you could borrow and what it might cost each month. Instant, illustrative mortgage calculators from Instant Mortgages Ltd, Woodford Green — then talk to an adviser for the real figure.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,17 +64,21 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Calculators</p>
-    <h1>Mortgage calculators</h1>
-    <p class="lede">Get a rough answer in seconds — how much you could borrow and what it might cost each month. Then let a qualified adviser turn "roughly" into an exact figure for your circumstances.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Calculators</p>
+    <h1 data-motion="lines">Mortgage calculators</h1>
+    <p class="lede" data-motion="rise">Get a rough answer in seconds — how much you could borrow and what it might cost each month. Then let a qualified adviser turn "roughly" into an exact figure for your circumstances.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><rect x="30" y="12" width="60" height="96" rx="9"/><rect x="40" y="23" width="40" height="18" rx="3"/><path d="M44 56h.5M60 56h.5M76 56h.5M44 72h.5M60 72h.5M76 72h.5M44 88h.5M60 88h.5M76 88h.5" stroke-width="7"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap cols">
     <div>
+      <div class="chapter" data-motion="rise">
       <p class="eyebrow">Borrowing calculator</p>
       <h2>How much could you borrow?</h2>
       <p>Buying a property can be the biggest decision you'll ever make — so start with a realistic number. Enter your income and deposit below and you'll see an instant, illustrative borrowing range as you type. Lenders each calculate affordability differently, which is why we search the whole market for the one that suits you.</p>
@@ -91,8 +98,9 @@
         </div>
         <p class="fine">Instant illustration only — not advice or a lending decision. Your adviser will give you an accurate figure based on your full circumstances.</p>
       </div>
-
-      <p class="eyebrow" style="margin-top:32px;">Monthly cost example</p>
+      </div>
+      <div class="chapter" data-motion="rise">
+      <p class="eyebrow">Monthly cost example</p>
       <h2>What might it cost per month?</h2>
       <p>A quick way to estimate a monthly repayment: find the rate closest to your deal below, then scale by how much you're borrowing. The figures show the cost <strong>per £100,000 borrowed over a 25-year term</strong> — so a £200,000 repayment mortgage at 4.19% would be roughly 2 × £538 = £1,076 a month.</p>
       <table class="rates">
@@ -139,8 +147,9 @@
         <li>Rough monthly costs at a glance, repayment and interest-only</li>
         <li>When you're ready, an adviser turns the estimate into a real Decision in Principle</li>
       </ul>
-
-      <p class="eyebrow" style="margin-top:32px;">Common questions</p>
+      </div>
+      <div class="chapter chapter-faq" data-motion="rise">
+      <p class="eyebrow">Common questions</p>
       <h2>Calculator FAQs</h2>
       <div class="faq">
         <details>
@@ -160,8 +169,10 @@
           <p>Nothing, unless you want it to. When you're ready, book a free callback — we'll check your real affordability across every major lender and process a Decision in Principle so you can house-hunt with confidence.</p>
         </details>
       </div>
+      </div>
+
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -177,9 +188,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Come and experience the instant difference</h2>
+    <h2 data-motion="lines">Come and experience the instant difference</h2>
     <p class="lede">A free, no-obligation chat with a qualified adviser — and honest answers about what you can afford.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -240,6 +251,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

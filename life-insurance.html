@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Life Insurance — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Term life insurance advice alongside your mortgage. A lump sum for your family if you die during the term — we compare plans across the market. Woodford Green, London &amp; Essex.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,23 +64,28 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="protection.html">Protection</a> <span>/</span> Life insurance</p>
-    <h1>Life insurance that fits your mortgage</h1>
-    <p class="lede">A simple plan that pays your family a lump sum if you die during the policy term — so the mortgage is taken care of and the people you love can stay in their home.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> <a href="protection.html">Protection</a> <span>/</span> Life insurance</p>
+    <h1 data-motion="lines">Life insurance that fits your mortgage</h1>
+    <p class="lede" data-motion="rise">A simple plan that pays your family a lump sum if you die during the policy term — so the mortgage is taken care of and the people you love can stay in their home.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><path d="M60 100S16 73 16 44a21 21 0 0 1 44-11 21 21 0 0 1 44 11c0 29-44 56-44 56z"/><path d="M60 52v24M48 64h24"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap cols">
     <div>
+      <div class="chapter" data-motion="rise">
       <p class="eyebrow">What it is</p>
       <h2>Cover for the years that matter most</h2>
       <p>Term life insurance is the most straightforward form of life cover — and usually the cheapest. You choose an amount and a term, often matched to your mortgage, and if you die during that term the plan pays out a one-off lump sum.</p>
       <p>Your adviser will help you shape the cover to fit. Decreasing cover reduces in line with a repayment mortgage balance and keeps the cost down; level cover pays the same lump sum throughout the term. You can also add extras such as critical illness cover, so the plan pays out once on diagnosis of a qualifying serious illness or if you die during the term — whichever comes first.</p>
-
-      <p class="eyebrow" style="margin-top:36px;">Who it's for</p>
+      </div>
+      <div class="chapter" data-motion="rise">
+      <p class="eyebrow">Who it's for</p>
       <h2>Anyone with people who depend on them</h2>
       <p>If you have young children, a partner, or anyone who relies on your income, life insurance makes sure a personal tragedy doesn't become a financial one too. It's most often used to clear a mortgage or other loan, so your family is never left repaying a debt on their own.</p>
       <p>Because we advise on plans from across the market, we recommend the policy that's right for you — not the one that's easiest to sell. And because we arrange your mortgage too, the cover is set up to match it exactly.</p>
@@ -90,8 +98,9 @@
         <li>Add critical illness cover for a payout on diagnosis, not just death</li>
         <li>We compare plans from across the market and explain the differences plainly</li>
       </ul>
-
-      <p class="eyebrow" style="margin-top:36px;">Common questions</p>
+      </div>
+      <div class="chapter chapter-faq" data-motion="rise">
+      <p class="eyebrow">Common questions</p>
       <h2>Life insurance, answered</h2>
       <div class="faq">
         <details>
@@ -111,8 +120,10 @@
           <p>The cover simply ends — there's no cash-in value with a term plan, which is part of why it costs so little. If you still want cover at that point, we'll review your options with you. If you'd like cover with no end date, take a look at whole of life plans.</p>
         </details>
       </div>
+      </div>
+
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -128,9 +139,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Protection sorted in the same conversation</h2>
+    <h2 data-motion="lines">Protection sorted in the same conversation</h2>
     <p class="lede">A free, no-obligation chat with a qualified adviser — plain answers about the cover you need, and none you don't.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -191,6 +202,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>

@@ -132,17 +132,7 @@ nav.main .sub a { font-weight: 500; padding: 8px 12px; }
 }
 .calc .fine { font-size: 11.5px; color: var(--muted); margin: 12px 0 0; line-height: 1.5; }
 
-/* rate ticker */
-.ticker { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.08); overflow: hidden; padding: 10px 0; }
-.ticker-track { display: flex; gap: 48px; white-space: nowrap; animation: tick 45s linear infinite; width: max-content; }
-.ticker span { color: #8FA9BC; font-size: 13px; }
-.ticker b { color: #fff; font-variant-numeric: tabular-nums; }
-.ticker .up { color: var(--teal-bright); }
-@keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) {
-  .ticker-track { animation: none; }
-  html { scroll-behavior: auto; }
-}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* trust bar */
 .trust { background: var(--card); border-bottom: 1px solid var(--line); }
@@ -305,11 +295,6 @@ footer.site a:hover { color: var(--teal-bright); }
 }
 .chat-opts button:hover { background: var(--teal-wash); }
 
-/* reveal on scroll */
-.reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
-.reveal.in { opacity: 1; transform: none; }
-@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
-
 /* focus */
 a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
   outline: 3px solid var(--teal-bright); outline-offset: 2px;
@@ -338,4 +323,153 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 @media (max-width: 640px) {
   .tiles, .form-grid { grid-template-columns: 1fr; }
   .foot-grid { grid-template-columns: 1fr; }
+}
+
+/* =====================================================================
+   v2 (20 Oct 2026): AMP motion kit, brand film, journey tracker,
+   chapter cards, drawn page-hero art, team section, example-rates strip.
+   Start states for motion live in motion-kit/amp-motion.css (only under
+   html.amp-motion), so no JS / reduced motion = everything visible.
+   ===================================================================== */
+
+/* header: tighter once the page scrolls */
+header.site .site-inner { transition: padding 0.25s ease; }
+header.site.is-scrolled .site-inner { padding-top: 8px; padding-bottom: 8px; }
+header.site.is-scrolled { box-shadow: 0 6px 20px rgba(16, 39, 59, 0.08); }
+
+/* brand light that drifts in once on the dark bands */
+.hero, .page-hero { --wash-a: rgba(63, 201, 172, 0.30); --wash-b: rgba(46, 158, 135, 0.20); }
+.cta-band { --wash-a: rgba(255, 255, 255, 0.20); --wash-b: rgba(16, 39, 59, 0.22); }
+.hero .btn-solid { --motion-ring: rgba(63, 201, 172, 0.55); }
+
+/* hero: watch link + calculator figure that settles as you type */
+.watch-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; font-weight: 600; font-size: 15px; color: #DCE6EC; text-decoration: none; }
+.watch-link svg { width: 30px; height: 30px; color: var(--teal-bright); transition: transform 0.25s ease; }
+.watch-link:hover { color: #fff; }
+.watch-link:hover svg { transform: scale(1.1); }
+.calc .result { transition: background-color 0.4s ease; }
+.calc .result.is-updating { background: #D5EEE6; }
+
+/* example-rates strip (replaces the endless ticker: honest label, zero idle CPU) */
+.rates-strip { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.08); }
+.rates-strip .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 34px; padding-top: 12px; padding-bottom: 12px; }
+.rates-strip span { color: #8FA9BC; font-size: 13px; white-space: nowrap; }
+.rates-strip b { color: #fff; font-variant-numeric: tabular-nums; }
+.rates-strip .note { color: var(--teal-bright); font-weight: 600; }
+.rates-strip .note a { color: inherit; }
+
+/* brand film: plays once when half on screen, rests on its end card */
+.film-sec .film-frame { max-width: 940px; margin: 34px auto 0; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 70px rgba(16, 39, 59, 0.22); }
+.film { position: relative; background: var(--ink); }
+.film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--ink); }
+.film-ui { position: absolute; right: 16px; bottom: 16px; display: flex; gap: 8px; }
+.film-ui[hidden], .film-ui button[hidden] { display: none; }
+.film-ui button {
+  font: 600 13.5px/1 var(--sans); color: #fff; cursor: pointer;
+  background: rgba(16, 39, 59, 0.62); border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  padding: 10px 16px; border-radius: 999px; transition: background 0.2s ease;
+}
+.film-ui button:hover { background: rgba(16, 39, 59, 0.82); }
+.film-ui .film-sound[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); }
+.film-cap { text-align: center; font-size: 13px; color: var(--muted); margin: 14px 0 0; }
+
+/* journey tracker: five stages, lit one by one (static = all lit) */
+.journey { list-style: none; margin: 44px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; position: relative; counter-reset: stage; }
+.journey::before, .journey::after {
+  content: ""; position: absolute; top: 27px; left: 10%; right: 10%; height: 4px; border-radius: 2px; background: var(--line);
+}
+.journey::after { background: var(--teal); transform-origin: left center; transition: transform 2.6s cubic-bezier(0.45, 0, 0.25, 1) 0.3s; }
+.journey li { position: relative; text-align: center; counter-increment: stage; }
+.journey .dot {
+  position: relative; z-index: 1; width: 58px; height: 58px; margin: 0 auto 16px; border-radius: 50%;
+  background: var(--teal); border: 4px solid var(--teal); display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 0 6px var(--paper);
+}
+.band.alt .journey .dot { box-shadow: 0 0 0 6px var(--card); }
+.journey .dot svg { width: 26px; height: 26px; stroke: #fff; fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.journey h3 { font-size: 17.5px; margin: 0 0 6px; }
+.journey p { font-size: 14px; margin: 0 auto; max-width: 22ch; }
+.journey-note { text-align: center; margin: 34px auto 0; font-size: 15px; max-width: 60ch; }
+.journey-note strong { color: var(--ink); }
+/* before the tracker plays (JS armed): dots empty, line empty */
+html.amp-motion .journey:not(.is-played) .dot { background: var(--card); border-color: var(--line); }
+html.amp-motion .journey:not(.is-played) .dot svg { opacity: 0; }
+html.amp-motion .journey:not(.is-played)::after { transform: scaleX(0); }
+html.amp-motion .journey .dot { transition: background-color 0.35s ease var(--d, 0s), border-color 0.35s ease var(--d, 0s); }
+html.amp-motion .journey .dot svg { transition: opacity 0.35s ease var(--d, 0s); }
+html.amp-motion .journey h3 { transition: color 0.35s ease var(--d, 0s); }
+.journey li:nth-child(1) { --d: 0.3s; }
+.journey li:nth-child(2) { --d: 0.95s; }
+.journey li:nth-child(3) { --d: 1.6s; }
+.journey li:nth-child(4) { --d: 2.25s; }
+.journey li:nth-child(5) { --d: 2.9s; }
+html.amp-motion .journey:not(.is-played) h3 { color: #9AABB9; }
+
+/* inner pages: hero text + drawn line-art */
+.page-hero .wrap { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
+.hero-art {
+  width: 168px; height: 168px; padding: 20px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(63, 201, 172, 0.16) 0%, rgba(63, 201, 172, 0.04) 60%, transparent 72%);
+  fill: none; stroke: var(--teal-bright); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* inner pages: long copy broken into chapter cards */
+.cols > div:first-child { counter-reset: chap; }
+.chapter {
+  position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+  padding: 30px 34px 28px; margin-bottom: 18px; counter-increment: chap;
+}
+.band.alt .chapter { background: var(--paper); }
+.chapter:not(.chapter-faq)::before {
+  content: counter(chap, decimal-leading-zero); position: absolute; top: 24px; right: 30px;
+  font-family: var(--serif); font-size: 30px; color: #C9E6DD; font-variant-numeric: tabular-nums;
+}
+.chapter .eyebrow { margin-top: 0; }
+.chapter h2 { font-size: clamp(24px, 3vw, 30px); padding-right: 48px; }
+.chapter > :last-child { margin-bottom: 0; }
+.chapter-faq { background: none !important; border: none; padding: 12px 0 0; }
+.chapter .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+.chapter .checks li { background: var(--teal-wash); border-radius: 12px; padding: 12px 14px 12px 44px; font-size: 14.5px; line-height: 1.5; }
+.chapter .checks li::before { left: 14px; top: 13px; background: #fff; }
+.chapter .checks li::after { left: 18px; top: 10px; }
+
+/* about: the team (photo slots until the real photos arrive) */
+.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px; }
+.member { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.band.alt .member { background: var(--paper); }
+.member .ph {
+  aspect-ratio: 4 / 3.4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  background: linear-gradient(160deg, var(--teal-wash), #D6ECE5); color: var(--teal-deep);
+  font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase;
+}
+.member .ph svg { width: 64px; height: 64px; stroke: var(--teal); fill: none; stroke-width: 1.6; }
+.member .body { padding: 18px 22px 22px; }
+.member h3 { font-size: 19px; margin: 0 0 2px; }
+.member .role { font-size: 13.5px; color: var(--muted); margin: 0 0 10px; }
+.member p { font-size: 14.5px; margin: 0; }
+.team-note { text-align: center; font-size: 13px; color: var(--muted); margin-top: 16px; }
+
+@media (max-width: 940px) {
+  .journey { grid-template-columns: 1fr; gap: 22px; max-width: 440px; margin-left: auto; margin-right: auto; }
+  .journey::before, .journey::after { top: 10px; bottom: 10px; left: 27px; right: auto; width: 4px; height: auto; transform-origin: center top; }
+  html.amp-motion .journey:not(.is-played)::after { transform: scaleY(0); }
+  .journey li { display: grid; grid-template-columns: 58px 1fr; column-gap: 18px; text-align: left; align-items: start; }
+  .journey .dot { margin: 0; grid-row: span 2; }
+  .journey p { margin: 0; max-width: none; }
+  .team { grid-template-columns: 1fr; max-width: 420px; margin-left: auto; margin-right: auto; }
+}
+@media (max-width: 700px) {
+  .page-hero .wrap { grid-template-columns: 1fr; }
+  .hero-art { display: none; }
+  .chapter { padding: 24px 22px 22px; }
+  .chapter .checks { grid-template-columns: 1fr; }
+}
+
+/* v2 fixes: service cards are links, keep body colour; menu fits 1280-wide screens */
+.tile { color: var(--body); }
+@media (max-width: 1340px) and (min-width: 941px) {
+  .site-inner { gap: 18px; }
+  nav.main a { padding: 9px 9px; font-size: 14px; }
+  .call-cta { padding: 10px 16px !important; }
 }

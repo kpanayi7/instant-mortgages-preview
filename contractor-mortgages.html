@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contractor Mortgages — Instant Mortgages, Woodford Green</title>
 <meta name="description" content="Mortgages for contractors and the self-employed. Day-rate based lending from lenders who understand CIS, umbrella and limited company contractors. Instant Mortgages Ltd, Woodford Green.">
+<meta name="robots" content="noindex, nofollow">
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -13,7 +16,7 @@
 
 <div class="top-strip">Speak to a qualified adviser today — <a href="tel:02084989222">0208 498 9222</a> · Mon–Fri 9am–5:30pm</div>
 
-<header class="site">
+<header class="site" data-motion-header>
   <div class="site-inner">
     <a class="logo" href="index.html">
       <span class="roundel">im</span>
@@ -61,23 +64,28 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero" data-motion="wash">
   <div class="wrap">
-    <p class="crumb"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Contractor mortgages</p>
-    <h1>Contractor mortgages</h1>
-    <p class="lede">Contracting shouldn't cost you a mortgage. We know the lenders who'll assess you on your day rate — whether you work through CIS, an umbrella company or your own limited company.</p>
+    <div class="ph-text">
+    <p class="crumb" data-motion="rise"><a href="index.html">Home</a> <span>/</span> <a href="mortgages.html">Mortgages</a> <span>/</span> Contractor mortgages</p>
+    <h1 data-motion="lines">Contractor mortgages</h1>
+    <p class="lede" data-motion="rise">Contracting shouldn't cost you a mortgage. We know the lenders who'll assess you on your day rate — whether you work through CIS, an umbrella company or your own limited company.</p>
+    </div>
+    <svg class="hero-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false" data-motion="draw"><rect x="18" y="40" width="84" height="56" rx="9"/><path d="M44 40v-8a7 7 0 0 1 7-7h18a7 7 0 0 1 7 7v8"/><path d="M18 64h84"/><path d="M54 60v12h12V60"/></svg>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap cols">
     <div>
+      <div class="chapter" data-motion="rise">
       <p class="eyebrow">Contractors &amp; self-employed</p>
       <h2>Why contractors get turned away — and why you shouldn't be</h2>
       <p>Many lenders simply don't accept income based on a contract. Some won't recognise how contractors pay themselves. Others insist your lending can't be assessed on your day rate, or demand an unrealistic contracting history. And plenty of brokers don't fully understand each lender's criteria either — so contractors get bounced from lender to lender, collecting declined applications along the way.</p>
       <p>It doesn't have to work like that. A good number of lenders will happily base your borrowing on your <strong>day rate</strong> — often calculated as your rate × 5 days × 46 to 48 weeks — which usually means a far bigger figure than your accounts or payslips alone would suggest. The skill is knowing which lender to approach, first time.</p>
-
-      <p class="eyebrow" style="margin-top:24px;">Why Instant Mortgages</p>
+      </div>
+      <div class="chapter" data-motion="rise">
+      <p class="eyebrow">Why Instant Mortgages</p>
       <h2>We've done the lender homework for you</h2>
       <p>We've worked with all the major lenders for years and built relationships directly with their underwriters — so we know exactly what each one will and won't accept from CIS subcontractors, umbrella company workers and limited company contractors. Here's how we work with you:</p>
       <ul class="checks">
@@ -88,8 +96,9 @@
         <li>Day-rate, CIS, umbrella or Ltd — we speak the lender's language for each</li>
         <li>We do the hard work and the chasing; you get on with the day job</li>
       </ul>
-
-      <p class="eyebrow" style="margin-top:32px;">Common questions</p>
+      </div>
+      <div class="chapter chapter-faq" data-motion="rise">
+      <p class="eyebrow">Common questions</p>
       <h2>Contractor FAQs</h2>
       <div class="faq">
         <details>
@@ -109,8 +118,10 @@
           <p>£250 for mortgages over £150,000, £500 between £75,000 and £150,000, and £750 under £75,000 — and only if we succeed in getting you a mortgage offer. The fee is payable on receipt of that offer.</p>
         </details>
       </div>
+      </div>
+
     </div>
-    <div class="aside">
+    <div class="aside" data-motion="rise" data-motion-stagger>
       <div class="panel">
         <h3>Speak to an adviser</h3>
         <a class="tel num" href="tel:02084989222">0208 498 9222</a>
@@ -126,9 +137,9 @@
   </div>
 </section>
 
-<section class="cta-band">
+<section class="cta-band" data-motion="wash">
   <div class="wrap center">
-    <h2>Come and experience the instant difference</h2>
+    <h2 data-motion="lines">Come and experience the instant difference</h2>
     <p class="lede">A free, no-obligation chat with a qualified adviser — and honest answers about what you can afford.</p>
     <div class="actions" style="justify-content:center; margin-top:24px;">
       <a class="btn btn-solid" href="contact.html">Book a free callback</a>
@@ -189,6 +200,11 @@
   <div class="chat-opts"></div>
 </div>
 
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/vendor/DrawSVGPlugin.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
+<script defer src="js/im-motion.js"></script>
 <script src="js/main.js"></script>
 <script src="js/estimator.js"></script>
 <script src="js/chat.js"></script>
